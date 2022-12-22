@@ -29,4 +29,5 @@ Integreren heb ik via Vercell gedaan.
 
 # Testen
 
-Ik heb tijdens het bouwen mijn animatie al getest. het heeft nog kleine aanpassingen nodig, maar dit zijn minimale aanpassingen de animatie werkt naar behoren.
+Ik heb tijdens het bouwen mijn animatie al getest. het heeft nog kleine aanpassingen nodig, maar dit zijn minimale aanpassingen de animatie werkt naar behoren. Daarnaast heb ik dit component door 3 1e jaars laten testen. Ik heb dit gedaan voor feedback die ervoor zorgt dat ik mijn animatie kan verbeteren.
+
