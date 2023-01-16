@@ -8,12 +8,25 @@ Om gsap te begrijpen heb ik de docs doorgelezen en ben ik dit vervolgens gaan in
 
 # Ontwerpen
 
+Qua ontwerp heb ik een voorbeeld heb ik een ontwerp gemaakt op basis van een bestaand ontwerp die ik al op internet had gevonden. Ik heb hiervoor gekozen zodat ik mijn kan focussen op de animatie met gsap.
+
 
 ## Schets 
 
 
 
 # Bouwen
+
+## Instalatie
+
+Ik ben begonnen met het installeren van gsap en de een opzet in mijn code te zetten voor het gebruik van gsap. 
+
+## Code 
+
+Vervolgens ben ik de code gaan implementeren die ervoor zorgt dat mijn pagina met een transition word ingeladen.
+
+Voorbeeld:
+
 
 
 
