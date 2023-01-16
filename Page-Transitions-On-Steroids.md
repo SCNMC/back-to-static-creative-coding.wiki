@@ -27,6 +27,8 @@ Vervolgens ben ik de code gaan implementeren die ervoor zorgt dat mijn pagina me
 
 Voorbeeld:
 
+<img width="376" alt="Schermafbeelding 2023-01-16 om 15 03 47" src="https://user-images.githubusercontent.com/90189750/212696328-b10e7d23-d30e-484a-a3ce-d74b579e8e4e.png">
+
 
 
 
